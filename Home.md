@@ -5,3 +5,6 @@ Here you can find all the code used on my [YouTube Series](https://www.youtube.c
 ## Example available:
 * Interrupt
 * Serial
+* LCD Display
+* 7 Segments display
+* EEPROM
